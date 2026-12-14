@@ -1,4 +1,4 @@
-# Bruno Otárola — Portafolio & CV
+# Bruno Otárola - Portafolio & CV
 
 > **Language / Idioma:** [English](README.md) &nbsp;|&nbsp; Español
 
@@ -37,7 +37,7 @@ El portafolio está desplegado en GitHub Pages y es públicamente accesible en:
 
 ## Tecnologias
 
-Este proyecto está construido completamente con tecnologías web nativas — sin frameworks ni herramientas de build.
+Este proyecto está construido completamente con tecnologías web nativas - sin frameworks ni herramientas de build.
 
 | Capa         | Tecnología                                     |
 |--------------|------------------------------------------------|
@@ -45,7 +45,7 @@ Este proyecto está construido completamente con tecnologías web nativas — si
 | Estilos      | CSS3 (BEM + CSS Custom Properties)             |
 | Scripts      | JavaScript ES2020+ (strict mode, sin deps)     |
 | Iconos       | Font Awesome 6.5                               |
-| Tipografía   | Google Fonts — Inter & Poppins                 |
+| Tipografía   | Google Fonts - Inter & Poppins                 |
 | Hosting      | GitHub Pages                                   |
 | Formularios  | Formspree (formulario de contacto serverless)  |
 
@@ -71,32 +71,32 @@ portfolio/
 
 ## Funcionalidades
 
-- **Animaciones scroll-reveal** — los elementos se animan al entrar al viewport con IntersectionObserver
-- **Efecto de tipeo** — títulos profesionales que se ciclan en el hero con animación de escritura
-- **Barras de habilidades animadas** — las barras se llenan progresivamente al hacer scroll
-- **Navegación responsive** — menú hamburguesa con transiciones suaves en dispositivos móviles
-- **Indicador de progreso de lectura** — barra delgada en la parte superior que registra el avance de scroll
-- **Formulario de contacto** — envío serverless a través de Formspree, entregado directamente al Gmail
-- **Totalmente accesible** — HTML semántico, etiquetas ARIA, navegable con teclado
-- **Tema oscuro** — paleta oscura consistente con acentos en azul eléctrico y violeta
-- **Rendimiento primero** — sin frameworks JavaScript, scripts diferidos, assets optimizados
+- **Animaciones scroll-reveal** - los elementos se animan al entrar al viewport con IntersectionObserver
+- **Efecto de tipeo** - títulos profesionales que se ciclan en el hero con animación de escritura
+- **Barras de habilidades animadas** - las barras se llenan progresivamente al hacer scroll
+- **Navegación responsive** - menú hamburguesa con transiciones suaves en dispositivos móviles
+- **Indicador de progreso de lectura** - barra delgada en la parte superior que registra el avance de scroll
+- **Formulario de contacto** - envío serverless a través de Formspree, entregado directamente al Gmail
+- **Totalmente accesible** - HTML semántico, etiquetas ARIA, navegable con teclado
+- **Tema oscuro** - paleta oscura consistente con acentos en azul eléctrico y violeta
+- **Rendimiento primero** - sin frameworks JavaScript, scripts diferidos, assets optimizados
 
 ---
 
 ## Perfil profesional
 
 **Bruno David Otárola González**
-Ingeniero en Informática — Desarrollador Full Stack (Web, Mobile, APIs e IoT) & Docente TI
+Ingeniero en Informática - Desarrollador Full Stack (Web, Mobile, APIs e IoT) & Docente TI
 
 Bruno es Ingeniero en Informática egresado con distinción de la Universidad Santo Tomás (2021). Se desempeñó como **Desarrollador Full Stack & Mobile en Correos Chile** hasta el 31 de agosto de 2026, liderando el ciclo de vida completo de aplicaciones móviles corporativas críticas. Su especialidad principal es el desarrollo mobile con **Flutter/Dart** y **React Native/TypeScript**, respaldado por sólida experiencia en arquitecturas cloud sobre **HuaweiCloud y AWS**, pipelines CI/CD con Jenkins y contenedores Docker.
 
-Actualmente es **Docente de Santo Tomás**, donde imparte **IoT**, **Programación Web (React, HTML5)** y **Estructura de Datos y Algoritmos (Python)** — un rol que lo mantiene en permanente actualización técnica y desarrolla sus capacidades para comunicar conceptos complejos con claridad.
+Actualmente es **Docente de Santo Tomás**, donde imparte **IoT**, **Programación Web (React, HTML5)** y **Estructura de Datos y Algoritmos (Python)** - un rol que lo mantiene en permanente actualización técnica y desarrolla sus capacidades para comunicar conceptos complejos con claridad.
 
 ---
 
 ## Experiencia laboral
 
-### IP-CFT Santo Tomás — Docente de Especialidad TI
+### IP-CFT Santo Tomás - Docente de Especialidad TI
 **2024 – Actualidad**
 
 Actualmente docente en Santo Tomás: IoT, Programación Web (React, HTML5) y Estructura de Datos y Algoritmos (Python). Diseño de material didáctico, evaluaciones por competencias y mentoría personalizada a estudiantes.
@@ -105,7 +105,7 @@ Actualmente docente en Santo Tomás: IoT, Programación Web (React, HTML5) y Est
 
 ---
 
-### Correos Chile — Desarrollador Full Stack & Mobile
+### Correos Chile - Desarrollador Full Stack & Mobile
 **Febrero 2023 – Agosto 2026**
 
 Responsable del ciclo de vida completo de aplicaciones móviles corporativas: análisis, desarrollo, testing y despliegue. Optimización de infraestructura cloud, implementación de pipelines CI/CD con Jenkins, contenedores Docker y coordinación de equipos multidisciplinarios para entregas ágiles.
@@ -114,7 +114,7 @@ Responsable del ciclo de vida completo de aplicaciones móviles corporativas: an
 
 ---
 
-### LLEGÓ — API Developer
+### LLEGÓ - API Developer
 **Mayo 2022 – Enero 2023**
 
 Diseño e implementación de microservicios y APIs REST en Python con arquitectura Serverless. Gestión y optimización de servicios en HuaweiCloud (OBS, FunctionGraph, DMS). Integración con sistemas de terceros y documentación técnica con OpenAPI.
@@ -128,13 +128,13 @@ Diseño e implementación de microservicios y APIs REST en Python con arquitectu
 | Grado / Certificación                | Institución                          | Año         | Detalle                                          |
 |--------------------------------------|--------------------------------------|-------------|--------------------------------------------------|
 | Ingeniería en Informática            | Universidad Santo Tomás              | 2016 – 2021 | Egresado con Distinción · Alumno Sello 2020      |
-| HCIA — Cloud Computing               | Huawei ICT Academy                   | 2022        | Certificación oficial                            |
-| Flutter & Dart — The Complete Guide  | Udemy (Maximilian Schwarzmüller)     | 2021        | +28 horas                                        |
+| HCIA - Cloud Computing               | Huawei ICT Academy                   | 2022        | Certificación oficial                            |
+| Flutter & Dart - The Complete Guide  | Udemy (Maximilian Schwarzmüller)     | 2021        | +28 horas                                        |
 | Formación Pedagógica                 | IP-CFT Santo Tomás                   | 2023 – 2026 | Docencia de Educación Superior                   |
 | Uso de IA - Vibe Engineer          | Udemy                                |             | Inteligencia Artificial |
 | De Novato a Experto en IA          | Big School                           |             | Inteligencia Artificial |
-| Certificados de Educación Superior   | Educación superior                   | —           | Formación académica y docente                    |
-| Generación de Prompts                | IA aplicada al desarrollo            | —           | Prompt Engineering                               |
+| Certificados de Educación Superior   | Educación superior                   | -           | Formación académica y docente                    |
+| Generación de Prompts                | IA aplicada al desarrollo            | -           | Prompt Engineering                               |
 
 > **Mi sello personal:** llevo la IA a la sala de clases y a proyectos reales: enseño a usarla como copiloto y no como muleta, siempre validando, probando y entendiendo lo que se construye.
 
@@ -170,8 +170,6 @@ Diseño e implementación de microservicios y APIs REST en Python con arquitectu
 
 | Canal      | Detalle                                                                     |
 |------------|-----------------------------------------------------------------------------|
-| Email      | [bruno.otarola.g@gmail.com](mailto:bruno.otarola.g@gmail.com)               |
-| Teléfono   | [+56 9 9185 2029](tel:+56991852029)                                         |
 | LinkedIn   | [linkedin.com/in/bruno-otarola](https://www.linkedin.com/in/bruno-otarola)    |
 | Ubicación  | El Quisco, Región de Valparaíso, Chile                                      |
 
@@ -180,4 +178,4 @@ Diseño e implementación de microservicios y APIs REST en Python con arquitectu
 ## Licencia
 
 Este proyecto es de código abierto bajo la [Licencia MIT](https://opensource.org/licenses/MIT).  
-Diseño y contenido &copy; 2026 Bruno Otárola — Todos los derechos reservados.
+Diseño y contenido &copy; 2026 Bruno Otárola - Todos los derechos reservados.
