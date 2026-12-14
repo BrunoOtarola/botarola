@@ -1,11 +1,11 @@
 /**
- * @fileoverview CV / Portfolio — Bruno David Otárola González
+ * @fileoverview CV / Portfolio - Bruno David Otárola González
  * @description  Módulo principal de interactividad del portafolio.
  *               Gestiona animaciones de entrada, navegación adaptativa,
  *               efecto de tipeo, barras de habilidades y formulario de contacto.
  *
  * @version      2.0.0
- * @author       Bruno Otárola <bruno.otarola.g@gmail.com>
+ * @author       Bruno Otárola
  * @license      MIT
  */
 
@@ -40,7 +40,7 @@ const TYPED_STRINGS = [
 ];
 
 /* ==========================================================================
-   INTERNACIONALIZACIÓN — Diccionario ES / EN
+   INTERNACIONALIZACIÓN - Diccionario ES / EN
    ========================================================================== */
 
 const TRANSLATIONS = {
@@ -102,7 +102,6 @@ const TRANSLATIONS = {
     'contact.label':          '¿Hablamos?',
     'contact.title':          'Ponte en <span>Contacto</span>',
     'contact.intro':          'Estoy abierto a nuevas oportunidades, proyectos freelance o colaboraciones académicas. No dudes en escribirme.',
-    'contact.phone.label':    'Teléfono',
     'contact.location.label': 'Ubicación',
     'form.name.label':          'Nombre',
     'form.name.placeholder':    'Tu nombre completo',
@@ -115,7 +114,7 @@ const TRANSLATIONS = {
     'form.error.email':    'Ingresa un correo electrónico válido.',
     'form.success':        '¡Mensaje enviado! Te responderé a la brevedad.',
     'form.error.send':     'Error al enviar. Intenta de nuevo.',
-    'form.error.offline':  'Sin conexión. Escríbeme directamente a bruno.otarola.g@gmail.com',
+    'form.error.offline':  'Sin conexión. Contáctame directamente por LinkedIn.',
     'footer.tagline':      'Diseñado y desarrollado con pasión · El Quisco, Chile',
     'lang.switch.label':   'Switch language to English',
     'typed.strings': [
@@ -142,7 +141,7 @@ const TRANSLATIONS = {
     'about.title': 'Professional <span>Profile</span>',
     'about.p1':    'I am a <strong>Computer Science Engineer</strong> graduated with distinction from Universidad Santo Tomás. I worked as <strong>Full Stack Developer at Correos Chile</strong> until August 31, 2026, leading the complete lifecycle of critical mobile applications.',
     'about.p2':    'My specialty is mobile development with <strong>Flutter (Dart)</strong> and <strong>React Native (TypeScript)</strong>, backed by a solid foundation in cloud architectures on <strong>HuaweiCloud and AWS</strong>, CI/CD pipelines with Jenkins, and Docker containers.',
-    'about.p3':    'I am currently a <strong>Professor at Santo Tomás</strong>, where I teach <strong>IoT</strong>, <strong>Web Programming (React, HTML5)</strong>, and <strong>Data Structures & Algorithms (Python)</strong> — keeping me in continuous technical evolution and giving me unique communication skills.',
+    'about.p3':    'I am currently a <strong>Professor at Santo Tomás</strong>, where I teach <strong>IoT</strong>, <strong>Web Programming (React, HTML5)</strong>, and <strong>Data Structures & Algorithms (Python)</strong> - keeping me in continuous technical evolution and giving me unique communication skills.',
     'stat.years':     'Years of experience',
     'stat.apps':      'Published mobile apps',
     'stat.companies': 'Companies impacted',
@@ -184,7 +183,6 @@ const TRANSLATIONS = {
     "contact.label":          "Let's talk?",
     'contact.title':          'Get in <span>Touch</span>',
     'contact.intro':          'I am open to new opportunities, freelance projects, or academic collaborations. Feel free to reach out.',
-    'contact.phone.label':    'Phone',
     'contact.location.label': 'Location',
     'form.name.label':          'Name',
     'form.name.placeholder':    'Your full name',
@@ -197,7 +195,7 @@ const TRANSLATIONS = {
     'form.error.email':    'Please enter a valid email address.',
     'form.success':        'Message sent! I will get back to you shortly.',
     'form.error.send':     'Failed to send. Please try again.',
-    'form.error.offline':  'No connection. Write to me directly at bruno.otarola.g@gmail.com',
+    'form.error.offline':  'No connection. Reach out to me directly on LinkedIn.',
     'footer.tagline':      'Designed and developed with passion · El Quisco, Chile',
     'lang.switch.label':   'Cambiar idioma a Español',
     'typed.strings': [
@@ -362,7 +360,7 @@ function initNavigation() {
  * @returns {void}
  */
 function initSmoothScroll() {
-  const NAV_HEIGHT = 70; // px — altura de la navbar fija
+  const NAV_HEIGHT = 70; // px - altura de la navbar fija
 
   document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
     anchor.addEventListener('click', (event) => {
@@ -543,7 +541,7 @@ function updateActiveNavOnScroll() {
 
   if (!sections.length || !navItems.length) return;
 
-  const NAV_OFFSET = 100; // px — margen superior para activación
+  const NAV_OFFSET = 100; // px - margen superior para activación
 
   window.addEventListener('scroll', () => {
     let currentId = '';
@@ -670,7 +668,7 @@ function showFormFeedback(form, message, type) {
  * @returns {boolean} `true` si el formato es válido.
  */
 function isValidEmail(email) {
-  // Patrón RFC 5322 simplificado — suficiente para validación en cliente
+  // Patrón RFC 5322 simplificado - suficiente para validación en cliente
   const pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   return pattern.test(email);
 }

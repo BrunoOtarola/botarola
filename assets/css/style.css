@@ -1,12 +1,12 @@
 /* ==========================================================================
-   CV / Portfolio — Bruno David Otárola González
+   CV / Portfolio - Bruno David Otárola González
    Hoja de estilos principal
    Metodología: BEM + Custom Properties
    Compatibilidad: Evergreen browsers (Chrome 90+, Firefox 88+, Safari 14+)
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
-   1. TOKENS DE DISEÑO — CSS Custom Properties
+   1. TOKENS DE DISEÑO - CSS Custom Properties
    -------------------------------------------------------------------------- */
 :root {
   /* Paleta principal */
@@ -15,12 +15,12 @@
   --clr-surface-2:    #1a2236;
   --clr-border:       rgba(99, 179, 237, 0.15);
 
-  /* Acento primario — azul eléctrico */
+  /* Acento primario - azul eléctrico */
   --clr-accent:       #63b3ed;
   --clr-accent-dim:   rgba(99, 179, 237, 0.12);
   --clr-accent-glow:  rgba(99, 179, 237, 0.35);
 
-  /* Acento secundario — violeta */
+  /* Acento secundario - violeta */
   --clr-violet:       #a78bfa;
   --clr-violet-dim:   rgba(167, 139, 250, 0.12);
 
@@ -466,7 +466,7 @@ a {
 }
 
 /* --------------------------------------------------------------------------
-   5. LAYOUT COMPARTIDO — SECCIONES
+   5. LAYOUT COMPARTIDO - SECCIONES
    -------------------------------------------------------------------------- */
 .section {
   padding: var(--space-2xl) var(--space-xl);
@@ -586,7 +586,7 @@ a {
 }
 
 /* --------------------------------------------------------------------------
-   7. EXPERIENCIA — TIMELINE
+   7. EXPERIENCIA - TIMELINE
    -------------------------------------------------------------------------- */
 .timeline {
   position: relative;
@@ -1015,7 +1015,7 @@ a {
 }
 
 /* --------------------------------------------------------------------------
-   12. ANIMACIONES DE ENTRADA — Intersection Observer
+   12. ANIMACIONES DE ENTRADA - Intersection Observer
    -------------------------------------------------------------------------- */
 
 /* Estado inicial oculto */
@@ -1058,10 +1058,10 @@ a {
 .text-muted   { color: var(--clr-text-muted); }
 
 /* --------------------------------------------------------------------------
-   14. RESPONSIVE — Mobile First overrides
+   14. RESPONSIVE - Mobile First overrides
    -------------------------------------------------------------------------- */
 
-/* ── 1024 px — tabletas en horizontal ─────────────────────────────────── */
+/* ── 1024 px - tabletas en horizontal ─────────────────────────────────── */
 @media (max-width: 1024px) {
   .hero__container {
     grid-template-columns: 1fr;
@@ -1096,7 +1096,7 @@ a {
   }
 }
 
-/* ── 768 px — tabletas en vertical y móviles grandes ───────────────────── */
+/* ── 768 px - tabletas en vertical y móviles grandes ───────────────────── */
 @media (max-width: 768px) {
   :root {
     --space-xl:  1.25rem;
@@ -1213,7 +1213,7 @@ a {
   }
 }
 
-/* ── 480 px — móviles pequeños ─────────────────────────────────────────── */
+/* ── 480 px - móviles pequeños ─────────────────────────────────────────── */
 @media (max-width: 480px) {
   :root {
     --space-xl:  1rem;
